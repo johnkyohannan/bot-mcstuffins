@@ -1,0 +1,4 @@
+.env
+results.txt
+summaries.txt
+*.json
